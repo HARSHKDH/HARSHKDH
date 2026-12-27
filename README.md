@@ -21,7 +21,7 @@ Co-author · International Journal for Research Trends and Innovation (IJRTI) ·
 | [CYPHER](https://github.com/HARSHKDH/CYPHER-Personalized-for-your-own-PC-) | Voice-controlled desktop assistant; identity verification and LLM-driven automation | Electron, React, Node.js, Python, MongoDB |
 | [AURA](https://github.com/HARSHKDH/Code-Review-Platform---AURA) | AI code review, security findings, resume building and ATS analysis | React, TypeScript, Node.js, Prisma, PostgreSQL, Redis, Amazon S3 |
 | [Legal Metrology Compliance Checker](https://github.com/HARSHKDH/AI-Packaging-Status-Detector-) | Label and listing analysis, deterministic compliance checks, inspection reports; SIH problem 26034 | TypeScript, Next.js, Prisma |
-| [QuerySense](https://github.com/HARSHKDH/Smart-Query-Optimizer) | AI-assisted SQL analysis, query rewrites and index suggestions | React, Vite, Gemini |
+| [QuerySense](https://github.com/HARSHKDH/Smart-Query-Optimizer) · [Live demo](https://harshkdh.github.io/Smart-Query-Optimizer/) | AI-assisted SQL analysis, query rewrites and index suggestions | React, Vite, Gemini |
 | [Trinetra](https://github.com/HARSHKDH/Fake-Newz-Detector-Website) | Multi-source news credibility analysis | React, Django, FastAPI, NLP |
 | [Varta](https://github.com/HARSHKDH/Indian-version-of-Nagish-app---Varta) | Accessible multilingual real-time communication | Python, Django Channels, WebSockets |
 | [Vridhi](https://github.com/HARSHKDH/Teaching-Platform-For-Retired-Professional) | Mentorship and teaching platform for retired professionals | React, Django REST Framework |

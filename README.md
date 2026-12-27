@@ -4,7 +4,7 @@
 
 I build practical AI-powered software, with a focus on full-stack development, reliable APIs, intelligent workflows and system design. I am studying Computer Science and Engineering at Acropolis Institute of Technology and Research, Indore.
 
-[Professional portfolio](https://harsh-khandelwal-portfolio.auxify-2063.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/harsh-khandelwal-0707harsh/) · [Research paper](https://ijrti.org/viewpaperforall.php?paper=IJRTI2612913)
+[Professional portfolio](https://harshkdh.github.io/) · [LinkedIn](https://www.linkedin.com/in/harsh-khandelwal-0707harsh/) · [Research paper](https://ijrti.org/viewpaperforall.php?paper=IJRTI2612913)
 
 ## Research publication
 

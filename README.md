@@ -44,4 +44,4 @@ Co-author · International Journal for Research Trends and Innovation (IJRTI) ·
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/harsh-khandelwal-0707harsh/) · [GitHub](https://github.com/HARSHKDH)
+[LinkedIn](https://www.linkedin.com/in/harsh-khandelwal-0707harsh/) · [GitHub](https://github.com/HARSHKDH) · [Email](mailto:hkhandelwal0707@gmail.com)
